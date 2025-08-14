@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Freelance Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <div class="nav-inner">
+      <div class="brand">Freelance Manager</div>
+      <div class="nav-links">
+        <a class="active" href="index.html">Dashboard</a>
+        <a href="clients.html">Clients</a>
+        <a href="invoices.html">Invoices</a>
+      </div>
+    </div>
+  </nav>
+
+  <h1>Dashboard</h1>
+
+  <div id="summary">
+    <p>Total Clients: <span id="total-clients">0</span></p>
+    <p>Total Invoices: <span id="total-invoices">0</span></p>
+    <p>Total Value: $<span id="total-value">0</span></p>
+    <p>Paid Invoices: <span id="paid-count">0</span></p>
+    <p>Unpaid Invoices: <span id="unpaid-count">0</span></p>
+  </div>
+
+  <div id="quote-card">
+    <blockquote id="quote-text"></blockquote>
+    <cite id="quote-author"></cite>
+  </div>
+  <script src="utils.js"></script>
+
+  <script src="data.js"></script>
+  <script src="main.js"></script>
+
+</body>
+</html>

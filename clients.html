@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Client Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+    <div class="nav-inner">
+      <div class="brand">Freelance Manager</div>
+      <div class="nav-links">
+        <a href="index.html">Dashboard</a>
+        <a class="active" href="clients.html">Clients</a>
+        <a href="invoices.html">Invoices</a>
+      </div>
+    </div>
+  </nav>
+    <h1>Client Management</h1>
+
+    <form id="clientForm">
+        <input type="hidden" id="clientId">
+        <div>
+            <label>Name</label>
+            <input type="text" id="name" required>
+        </div>
+        <div>
+            <label>Email</label>
+            <input type="email" id="email" required>
+        </div>
+        <div>
+            <label>Company</label>
+            <input type="text" id="company" required>
+        </div>
+        <div>
+            <label>Notes</label>
+            <textarea id="notes"></textarea>
+        </div>
+        <button type="submit">Save Client</button>
+    </form>
+
+    <h2>Clients List</h2>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Name</th><th>Email</th><th>Company</th><th>Notes</th><th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="clientTable"></tbody>
+    </table>
+    <script src="data.js"></script> 
+    <script src="clients.js"></script>  
+    
+
+</body>
+</html>
